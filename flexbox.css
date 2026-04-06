@@ -1,0 +1,130 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #f4f4f4;
+}
+
+.contenedor{
+    width: 90%;
+    margin: auto;
+}
+
+/* HEADER */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ddd;
+    padding: 10px;
+}
+
+.logo{
+    background: #bbb;
+    padding: 10px 20px;
+}
+
+/* MENU FLEX */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.menu li{
+    background: #bbb;
+    padding: 8px 15px;
+}
+
+/* BOTON BUSCAR */
+.buscar{
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+}
+
+/* HERO */
+.hero{
+    margin: 10px 0;
+}
+
+.imagen-principal{
+    background: #ccc;
+    height: 250px;
+}
+
+/* SECCION 1 */
+.seccion-1{
+    text-align: center;
+    margin: 20px 0;
+}
+
+.seccion-1 h2{
+    margin-bottom: 10px;
+}
+
+.seccion-1 h4{
+    margin-bottom: 20px;
+    background: #ddd;
+    padding: 10px;
+}
+
+/* CAJAS FLEX */
+.contenedor-cajas{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.caja{
+    flex: 1;
+    background: #ddd;
+    padding: 15px;
+}
+
+/* SECCION 2 */
+.seccion-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #eee;
+    padding: 20px;
+    gap: 10px;
+}
+
+.seccion-2 input{
+    padding: 10px;
+    width: 250px;
+}
+
+.seccion-2 button{
+    padding: 10px 20px;
+}
+
+.logo2{
+    background: #bbb;
+    padding: 15px;
+}
+
+/* FOOTER FLEX */
+footer{
+    background: #ccc;
+    padding: 20px;
+}
+
+.footer-contenido{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-contenido div{
+    flex: 1;
+}
+
+.footer-contenido h4{
+    margin-bottom: 10px;
+}
